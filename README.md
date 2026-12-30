@@ -1,6 +1,6 @@
 # QA-Office
 
-Bộ văn phòng cho macOS và Windows: văn bản (DOCX), bảng tính (XLSX, CSV), trình chiếu (PPTX) và PDF. Giao diện tiếng Việt và tiếng Anh.
+Bộ văn phòng cho macOS và Windows: văn bản (DOCX), bảng tính (XLSX, CSV), trình chiếu (PPTX), PDF và Markdown (MD). Giao diện tiếng Việt và tiếng Anh.
 
 ![Bảng tính](docs/bang-tinh.png)
 
